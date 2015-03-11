@@ -1,3 +1,7 @@
-* [APS Standard](http://dev.apsstandard.org/develop/)
-* [APS Docs](http://doc.apsstandard.org/2.1/)
+Application Packaging Standard
+* [Developer portal](http://dev.apsstandard.org/develop/)
+* [Documentation](http://doc.apsstandard.org/2.1/)
 
+Parallels Automation
+* [5.5 Documentation](http://download.pa.parallels.com/poa/5.5/)
+* [6.0 Documentation](http://download.pa.parallels.com/pa/6.0/doc/)
