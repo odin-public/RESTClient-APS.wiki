@@ -2,6 +2,6 @@ RESTClient-APS is a fork of the most popular REST helper extension for Firefox, 
 
 * **Firefox 30+**
 
-There are no plans to extend backwards compatibility (as of 21.03.2015, even `ESR` release branch is at `31.5.0`) so far.
+This includes `aurora` and `esr` release channels as well. There are no plans to extend backwards compatibility (as of 21.03.2015, even `esr` release branch is at `31.5.0`) so far.
 
-**NOTE:** RESTClient APS is not designed to work alongside the original RESTClient. Remove the original RESTClient before installing this fork. [[More information|Frequently-Asked-Questions#test]].
+**Note:** RESTClient APS is not designed to work alongside the original RESTClient. Remove the original RESTClient before installing this fork. [[More information|Frequently-Asked-Questions#can-i-have-both-restclient-and-restclient-aps-installed-at-the-same-time]].
