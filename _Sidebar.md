@@ -1,5 +1,5 @@
 **Application Packaging Standard**
-* [Developer portal](http://dev.apsstandard.org/develop/)
+* [Developer Portal](http://dev.apsstandard.org/develop/)
 * [Documentation](http://doc.apsstandard.org/2.1/)
 
 **Parallels Automation**
