@@ -3,5 +3,5 @@
 * [Documentation](http://doc.apsstandard.org/2.1/)
 
 **Parallels Automation**
-* [5.5 Documentation](http://download.pa.parallels.com/poa/5.5/)
+* [5.5 Documentation](http://download.pa.parallels.com/poa/5.5/) ([Billing](http://download.pa.parallels.com/pba/5.5/))
 * [6.0 Documentation](http://download.pa.parallels.com/pa/6.0/doc/)
