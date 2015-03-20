@@ -10,4 +10,4 @@ APS is a standard that allows various vendors to integrate their cloud services 
 
 # Can I help?
 
-Sure you can. If you found an **issue**, you have a **feature suggestion** or want to **submit improved code**, feel free to use [issues](issues) and [pull requests](pulls) page. Your submission will be reviewed.
+Sure you can. If you found an **issue**, you have a **feature suggestion** or want to **submit improved code**, feel free to use [issues](../issues) and [pull requests](../pulls) page. Your submission will be reviewed.
