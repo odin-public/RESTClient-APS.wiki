@@ -1,4 +1,4 @@
-![RESTClient APS](img/hero.png)
+[[img/hero.png]]
 
 # What is this?
 
