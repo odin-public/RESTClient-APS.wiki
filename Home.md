@@ -1,4 +1,4 @@
-[[img/hero.PNG]]
+![RESTClient APS](img/hero.PNG)
 
 # What is this?
 
@@ -6,5 +6,4 @@
 
 APS is a standard that allows various vendors to integrate their cloud services and APIs into Parallels Automation platform. More information can be found on [APS Standard Website](http://dev.apsstandard.org/develop/) or by using the links on the right.
 
-# Contents
-
+*Select the topic on the right to continue.*
