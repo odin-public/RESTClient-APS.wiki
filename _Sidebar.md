@@ -1,5 +1,7 @@
+**Home**
+
 **Getting Started**
-* [Installation](/Installation)
+* [Installation](Installation)
 
 
 **Application Packaging Standard**
