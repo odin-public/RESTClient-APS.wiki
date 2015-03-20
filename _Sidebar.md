@@ -1,7 +1,9 @@
 **[[Home]]**
 
 **Getting Started**
-* [Installation](Installation)
+* [[Requirements]]
+* [[Installation]]
+* [[Basic Usage]]
 
 
 **Application Packaging Standard**
