@@ -18,6 +18,6 @@ Firefox `Addons` menu will be populated with the corresponding entry:
 
 Upon pressing `More`:
 
-[[img/addons-entry-more.PNG]]
+[[img/addons-entry-more.png]]
 
-If the toolbar icon does not appear, you may need to open Firefox menu (burger button: [[img/burger.PNG]]) and choose `Customize`. After that, drag the icon onto the desired place on the toolbar and press `Customize` again to save changes.
+If the toolbar icon does not appear, you may need to open Firefox menu (burger button: [[img/burger.png]]) and choose `Customize`. After that, drag the icon onto the desired place on the toolbar and press `Customize` again to save changes.
