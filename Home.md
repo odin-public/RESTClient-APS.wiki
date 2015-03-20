@@ -7,3 +7,7 @@
 APS is a standard that allows various vendors to integrate their cloud services and APIs into Parallels Automation platform. More information can be found on [APS Standard Website](http://dev.apsstandard.org/develop/) or by using the links on the right.
 
 *Select the topic on the right to continue.*
+
+# Can I help?
+
+Sure you can. If you found an **issue**, you have a **feature suggestion** or want to **submit improved code**, feel free to use [issues](issues) and [pull requests](pulls) page. Your submission will be reviewed.
