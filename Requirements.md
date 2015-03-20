@@ -1,4 +1,4 @@
-RESTClient-APS is a fork of the most popular REST helper extension for Firefox, [RESTClient](https://addons.mozilla.org/en-us/firefox/addon/restclient/) and therefore it inherits its only prerequisite:
+RESTClient APS is a fork of the most popular REST helper extension for Firefox, [RESTClient](https://addons.mozilla.org/en-us/firefox/addon/restclient/) and therefore it inherits its only prerequisite:
 
 * **Firefox 30+**
 
