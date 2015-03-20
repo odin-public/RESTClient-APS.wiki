@@ -5,6 +5,8 @@
 * [[Installation]]
 * [[Basic Usage]]
 
+**Features**
+* [[APS Token Fetching]]
 
 **Application Packaging Standard**
 * [Developer Portal](http://dev.apsstandard.org/develop/)
