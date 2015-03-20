@@ -1,3 +1,7 @@
+**Getting Started**
+* [Installation](/Installation)
+
+
 **Application Packaging Standard**
 * [Developer Portal](http://dev.apsstandard.org/develop/)
 * [Documentation](http://doc.apsstandard.org/2.1/)
