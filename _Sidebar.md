@@ -4,6 +4,7 @@
 * [[Requirements]]
 * [[Installation]]
 * [[Basic Usage]]
+* [[FAQ]]
 
 **Features**
 * [[APS Token Fetching|Feature:-APS-Token-Fetching]]
