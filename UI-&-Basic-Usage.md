@@ -40,4 +40,6 @@ This panel is only available after enabling the corresponding option in `Setting
 
 **[16]** cURL representation of main request (with manual refresh button), **[17]** ditto for token fetch request.
 
+Some basic usage patterns are discussed below.
+
 ### Fetching a list of resources available for a certain user on APSC bus
