@@ -7,7 +7,7 @@
 * [[FAQ|Frequently-Asked-Questions]]
 
 **Features**
-* [[Basic RESTClient|Features#Basic-RESTClient]]
+* [[Basic RESTClient|Features#basic-restclient]]
 * [[APS Token Fetching|[Feature]-APS-Token-Fetching]]
 * [[cURL Integration|[Feature]-cURL-Integration]]
 * [[Bookmarks|[Feature]-Bookmarks]]
