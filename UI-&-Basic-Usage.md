@@ -12,26 +12,32 @@ The main UI has several distinct areas:
 
 [[img/ui-top.png]]
 
-**[1]** Left menu bar (Bookmarks, Authentication, Headers, View), **[2]** right menu bar (Updater, Settings, Link to official repository)
+**[1]** Left menu bar (Bookmarks, Authentication, Headers, View), **[2]** right menu bar (Updater, Settings, Link to official repository).
 
 #### Request Panel
 
 [[img/ui-request.png]]
 
-
+**[3]** Request method selector, **[4]** URL field, **[5]** main send button, **[6]** body text field.
 
 #### APS Panel
 
 [[img/ui-aps.png]]
 
+**[7]** APS mode selector, **[8]** URL of POA API, **[9]** POA API credentials, **[10]** type of token to fetch, [11] latest token fetcher status message, [12] latest fetched token, [13] manual token refresh button.
+
 #### Response Panel
 
 [[img/ui-response.png]]
+
+**[14]** Response presentation selector tabs, **[15]** response in currently selected presentation.
 
 #### cURL Panel
 
 This panel is only available after enabling the corresponding option in `Settings` menu. It is enabled by default.
 
 [[img/ui-curl.png]]
+
+**[16]** cURL representation of main request (with manual refresh button), **[17]** ditto for token fetch request.
 
 ### Fetching a list of resources available for a certain user on APSC bus
