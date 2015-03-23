@@ -28,7 +28,7 @@ If you are an **administrator** at an enterprise, extended support release (`esr
 
 If you are an **individual**, I suggest using `stable` release channel (it can be installed even without `Administrator`-level machine access), you can download [latest version here](https://www.mozilla.org/en-US/firefox/all/).
 
-## Are there any plans for a similar extensions for Google Chrome?
+## Are there any plans for a similar extension for Google Chrome?
 
 Not at that time. My humble opinion on this is that Chrome can not be considered a good browser.
 
