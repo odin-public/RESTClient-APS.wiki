@@ -21,3 +21,4 @@
 **Parallels Automation**
 * [5.5 Documentation](http://download.pa.parallels.com/poa/5.5/) ([Billing](http://download.pa.parallels.com/pba/5.5/))
 * [6.0 Documentation](http://download.pa.parallels.com/pa/6.0/doc/)
+* [About APS token renewal](http://kb.sp.parallels.com/en/124302)
