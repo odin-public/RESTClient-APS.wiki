@@ -4,9 +4,11 @@ This page shows a basic usage patterns for RESTClient APS. More detailed informa
 
 After the installation, main UI can be accessed by pressing a corresponding button on the Firefox toolbar.
 
-[[img/main-ui-annotated.png]]
-
 **Note:** It is not recommended to have more than one window/tab of RESTClient APS open at the same time, this may cause unexpected behavior (since both instances will access the same SQLite database and preferences storage, more info about them [[can be found here|Frequently-Asked-Questions#how-do-i-clear-settings-and-persistent-data-for-this-extension]]).
+
+The main UI has several distinct areas:
+
+#### Top Menu Bar
 
 [\[1\]](#ref)
 
