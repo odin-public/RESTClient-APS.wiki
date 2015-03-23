@@ -10,7 +10,14 @@ The main UI has several distinct areas:
 
 #### Top Menu Bar
 
-[\[1\]](#ref)
+
+
+#### Request Panel
+#### APS Panel
+#### Response Panel
+#### cURL Panel
+
+This panel is only available after enabling the corresponding option in `Settings` menu. It is enabled by default.
 
 ### Fetching a list of resources available for a certain user on APSC bus
 
