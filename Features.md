@@ -6,7 +6,7 @@ That's the basic principle of it, any other functions (bookmarks, APS token fetc
 
 RESTClient APS is a fork that is designed to be non-intrusive and therefore provides a stock RESTClient experience if user desires so (just set APS mode to disabled, instructions below).
 
-The most basic workflow to send HTTP request would be:
+**The most basic workflow to send HTTP request would be:**
 
 1. Select the request method in <a href="UI-&-Basic-Usage#request-panel" target="_blank">[3]</a> 
 2. Enter the request URL in <a href="UI-&-Basic-Usage#request-panel" target="_blank">[4]</a>
