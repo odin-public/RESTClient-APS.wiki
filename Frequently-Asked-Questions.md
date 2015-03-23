@@ -14,7 +14,7 @@ Sometimes it's necessary to reset state of RESTCLient APS extension to defaults.
 Here are the steps:
 
 * Remove RESTClient APS extension through Firefox `Addons` menu.
-* Close Firefox.
+* Close Firefox (_make sure to close all its windows you may have open_).
 * Go to your Firefox profile folder. [This KBA may help](https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data#w_how-do-i-find-my-profile).
 * Remove `restclient.sqlite`.
 * Open `prefs.js` with any text editor. Remove all lines that start with `user_pref("extension.restclient.`.
