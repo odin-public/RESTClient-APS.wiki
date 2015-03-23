@@ -12,9 +12,13 @@ The main UI has several distinct areas:
 
 [[img/ui-top.png]]
 
+**[1]** Left menu bar (Bookmarks, Authentication, Headers, View), **[2]** right menu bar (Updater, Settings, Link to official repository)
+
 #### Request Panel
 
 [[img/ui-request.png]]
+
+
 
 #### APS Panel
 
@@ -31,4 +35,3 @@ This panel is only available after enabling the corresponding option in `Setting
 [[img/ui-curl.png]]
 
 ### Fetching a list of resources available for a certain user on APSC bus
-
