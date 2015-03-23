@@ -2,7 +2,7 @@
 
 **I strongly recommend against it**. This fork is based heavily on the original RESTClient and therefore they both have similar preferences and databases. This may and will cause various conflicts. 
 
-If you notice some strange issues after the installation, perform the [procedure on this page](#how-do-i-clear-settings-and-persistent-data-for-this-extensions) that will clear any data that may cause conflicts. If any issues remain, they are not related to conflicts between RESTClient extensions.
+If you notice some strange issues while both extensions are installed at the same time, perform the [procedure on this page](#how-do-i-clear-settings-and-persistent-data-for-this-extensions) that will clear any data that may cause conflicts. If any issues remain, they are not related to conflicts between RESTClient extensions.
 
 ## How do I clear settings and persistent data for this extensions?
 
