@@ -10,7 +10,7 @@ RESTClient APS is a fork that is designed to be non-intrusive and therefore prov
 
 1. Select the request method in <a href="UI-&-Basic-Usage#request-panel" target="_blank">[3]</a> 
 2. Enter the request URL in <a href="UI-&-Basic-Usage#request-panel" target="_blank">[4]</a>
-3. If you want to include request body (e.g. for `POST`), enter the text in <a href="UI-&-Basic-Usage#request-panel" target="_blank">[6]</a>
+3. If you want to include request body (e.g. for `POST` request), enter the text in <a href="UI-&-Basic-Usage#request-panel" target="_blank">[6]</a>
 4. Press the main request sending button <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a>
 
 [[img/send-basic-request.png]]
