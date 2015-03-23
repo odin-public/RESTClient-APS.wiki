@@ -15,7 +15,7 @@ RESTClient APS is a fork that is designed to be non-intrusive and therefore prov
 
 [[img/send-basic-request.png]]
 
-The response panel <a href="UI-&-Basic-Usage#response-panel" target="_blank">[15]</a>, will fill up with data and you can use its tabs <a href="UI-&-Basic-Usage#response-panel" target="_blank">[16]</a> to switch between representations.
+The response panel <a href="UI-&-Basic-Usage#response-panel" target="_blank">[15]</a>, will fill up with data and you can use its tabs <a href="UI-&-Basic-Usage#response-panel" target="_blank">[14]</a> to switch between representations.
 
 If you are looking for additions to your HTTP debugging stack, I'd highly recommend [Fiddler](http://www.telerik.com/download/fiddler) (for cases when you want to capture requests sent by something other than browser extensions)
 
