@@ -1,6 +1,6 @@
 This page shows a basic usage patterns for RESTClient APS. More detailed information about each individual feature is available from `Features` section on the right.
 
-### Main RESTClient APS UI
+## Main RESTClient APS UI
 
 After the installation, main UI can be accessed by pressing a corresponding button on the Firefox toolbar.
 
@@ -8,31 +8,31 @@ After the installation, main UI can be accessed by pressing a corresponding butt
 
 The main UI has several distinct areas:
 
-#### Top Menu Bar
+### Top Menu Bar
 
 [[img/ui-top.png]]
 
 **[1]** Left menu bar (bookmarks, authentication, headers, view), **[2]** right menu bar (auto updater, settings, link to official repository).
 
-#### Request Panel
+### Request Panel
 
 [[img/ui-request.png]]
 
 **[3]** Request method selector, **[4]** URL field, **[5]** main send button, **[6]** body text field.
 
-#### APS Panel
+### APS Panel
 
 [[img/ui-aps.png]]
 
 **[7]** APS mode selector, **[8]** URL of POA API, **[9]** POA API credentials, **[10]** type of token to fetch, [11] latest token fetcher status message, [12] latest fetched token, [13] manual token refresh button.
 
-#### Response Panel
+### Response Panel
 
 [[img/ui-response.png]]
 
 **[14]** Response presentation selector tabs, **[15]** response in currently selected presentation.
 
-#### cURL Panel
+### cURL Panel
 
 This panel is only available after enabling the corresponding option in `Settings` menu. It is enabled by default.
 
@@ -42,4 +42,4 @@ This panel is only available after enabling the corresponding option in `Setting
 
 Some basic usage patterns are discussed below.
 
-### Fetching a list of resources available for a certain user on APSC bus
+## Fetching a list of resources available for a certain user on APSC bus
