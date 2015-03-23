@@ -7,7 +7,12 @@
 * [[FAQ|Frequently-Asked-Questions]]
 
 **Features**
+* [[Basic RESTClient|[Feature]-Basic-RESTClient]]
 * [[APS Token Fetching|[Feature]-APS-Token-Fetching]]
+* [[cURL Integration|[Feature]-cURL-Integration]]
+* [[Bookmarks|[Feature]-Bookmarks]]
+* [[History|[Feature]-History]]
+* [[Auto Updater|[[Feature]-Auto-Updater]]
 
 **Application Packaging Standard**
 * [Developer Portal](http://dev.apsstandard.org/develop/)
