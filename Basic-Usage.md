@@ -8,7 +8,7 @@ After the installation, main UI can be accessed by pressing a corresponding butt
 
 **Note:** It is not recommended to have more than one window/tab of RESTClient APS open at the same time, this may cause unexpected behavior (since both instances will access the same SQLite database and preferences storage, more info about them [[can be found here|Frequently-Asked-Questions#how-do-i-clear-settings-and-persistent-data-for-this-extension]]).
 
-[[1]](#ref)
+[\[1\]](#ref)
 
 ### Fetching a list of resources available for a certain user on APSC bus
 
