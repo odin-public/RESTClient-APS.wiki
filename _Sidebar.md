@@ -3,7 +3,7 @@
 **Getting Started**
 * [[Requirements]]
 * [[Installation]]
-* [[Basic Usage]]
+* [[UI-&-Basic-Usage]]
 * [[FAQ|Frequently-Asked-Questions]]
 
 **Features**
