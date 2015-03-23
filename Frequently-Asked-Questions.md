@@ -4,7 +4,7 @@
 
 If you notice some strange issues while both extensions are installed at the same time, perform the [procedure on this page](#how-do-i-clear-settings-and-persistent-data-for-this-extensions) that will clear any data that may cause conflicts. If any issues remain, they are not related to conflicts between RESTClient extensions.
 
-## How do I clear settings and persistent data for this extensions?
+## How do I clear settings and persistent data for this extension?
 
 Sometimes it's necessary to reset state of RESTCLient APS extension to defaults. To do that, preferences and SQLite database need to be removed.
 
