@@ -19,3 +19,17 @@ Here are the steps:
 * Remove `restclient.sqlite`.
 * Open `prefs.js` with any text editor. Remove all lines that start with `user_pref("extension.restclient.`.
 * Start Firefox and re-install the extension.
+
+## Are there any plans to support compatibility for Firefox below version 30?
+
+No, that is not and most likely will never be planned. You should not use obsolete browser (any software, actually) versions. 
+
+If you are an **administrator** at an enterprise, extended support release (`esr` channel) of Firefox can be [downloaded here](https://www.mozilla.org/en-US/firefox/organizations/all/). It is in your best interests that your users the most up-to-date versions of software.
+
+If you are an **individual**, I suggest using `stable` release channel (it can be installed even without `Administrator`-level machine access), you can download [latest version here](https://www.mozilla.org/en-US/firefox/all/).
+
+## Are there any plans for a similar extensions for Google Chrome?
+
+Not at that time. My humble opinion on this is that Chrome can not be considered a good browser.
+
+If someone wants to make that happen, I will gladly provide any information that may help in developing such an extension.
