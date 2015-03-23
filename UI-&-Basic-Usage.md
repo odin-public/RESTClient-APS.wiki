@@ -12,7 +12,7 @@ The main UI has several distinct areas:
 
 [[img/ui-top.png]]
 
-**[1]** Left menu bar (Bookmarks, Authentication, Headers, View), **[2]** right menu bar (Updater, Settings, Link to official repository).
+**[1]** Left menu bar (bookmarks, authentication, headers, view), **[2]** right menu bar (auto updater, settings, link to official repository).
 
 #### Request Panel
 
