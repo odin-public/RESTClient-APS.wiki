@@ -8,7 +8,7 @@ RESTClient APS is a fork that is designed to be non-intrusive and therefore prov
 
 The mos basic workflow here would be:
 
-1. Select the request method in [\[1\]](UI-&-Basic-Usage#request-panel){:target="_blank"}
+1. Select the request method in <a href="UI-&-Basic-Usage#request-panel" target="_blank">lol</a> 
 
 If you are looking for additions to your HTTP debugging stack, I'd highly recommend [Fiddler](http://www.telerik.com/download/fiddler) (for cases when you want to capture requests sent by something other than browser exnetios)
 
