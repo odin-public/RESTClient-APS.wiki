@@ -8,10 +8,10 @@ RESTClient APS is a fork that is designed to be non-intrusive and therefore prov
 
 **The most basic workflow to send HTTP request would be:**
 
-1. Select the request method in <a href="UI-&-Basic-Usage#request-panel" target="_blank">[3]</a> 
-2. Enter the request URL in <a href="UI-&-Basic-Usage#request-panel" target="_blank">[4]</a>
-3. If you want to include request body (e.g. for `POST` request), enter the text in <a href="UI-&-Basic-Usage#request-panel" target="_blank">[6]</a>
-4. Press the main request sending button <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a>
+1. Select the request method in <a href="UI-&-Basic-Usage#request-panel" target="_blank">[3]</a>.
+2. Enter the request URL in <a href="UI-&-Basic-Usage#request-panel" target="_blank">[4]</a>.
+3. If you want to include request body (e.g. for `POST` request), enter the text in <a href="UI-&-Basic-Usage#request-panel" target="_blank">[6]</a>.
+4. Press the main request sending button <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a>.
 
 [[img/send-basic-request.png]]
 
@@ -19,7 +19,7 @@ The response panel <a href="UI-&-Basic-Usage#response-panel" target="_blank">[15
 
 Another basic RESTClient feature is the ability to add any custom headers you may want to your request. Just select `Headers -> Custom Header` in the menu <a href="UI-&-Basic-Usage#top-menu-bar" target="_blank">[1]</a>.
 
-If you are looking for additions to your HTTP debugging stack, I'd highly recommend [Fiddler](http://www.telerik.com/download/fiddler) (for cases when you want to capture requests sent by something other than browser extensions)
+If you are looking for additions to your HTTP debugging stack, I'd highly recommend [Fiddler](http://www.telerik.com/download/fiddler) (for cases when you want to capture requests sent by something other than browser extensions).
 
 ## APS Token Fetching
 
