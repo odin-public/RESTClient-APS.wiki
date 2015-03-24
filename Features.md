@@ -78,6 +78,6 @@ Another functionality original RESTClient already had and that was expanded by t
 
 ## Bookmarks & History
 
-## Keyboard shortcuts
+## Keyboard Shortcuts
 
 ## Auto Updater
