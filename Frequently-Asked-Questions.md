@@ -34,7 +34,7 @@ Not at that time. My humble opinion on this is that Chrome can not be considered
 
 If someone wants to make that happen, I will gladly provide any information that may help in developing such an extension.
 
-## Why do you have `Username` and `Password` fields <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[9]</a>? It seems to work fine without them.
+## Why do you have `Username` and `Password` fields <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[9]</a> on APS panel? It seems to work fine without them.
 
 It only works fine because authentication is disabled for PA API (that is usually done on testing environments, unlike the picture below, host whitelist is also enabled when that is the case):
 
