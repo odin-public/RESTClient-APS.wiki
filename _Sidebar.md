@@ -13,6 +13,7 @@
 * [[Bookmarks|[Feature]-Bookmarks]]
 * [[History|[Feature]-History]]
 * [[Auto Updater|[[Feature]-Auto-Updater]]
+* [[Other...|Features#other-features]]
 
 **Application Packaging Standard**
 * [Developer Portal](http://dev.apsstandard.org/develop/)
