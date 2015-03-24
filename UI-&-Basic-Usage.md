@@ -22,13 +22,13 @@ The main UI has several distinct areas:
 
 ### APS Panel
 
-[[img/ui-aps.png]]
+[[img/ui-aps.png|width=636px]]
 
 **[7]** APS mode selector, **[8]** URL of POA API, **[9]** POA API credentials, **[10]** type of token to fetch, [11] latest token fetcher status message, [12] latest fetched token, [13] manual token refresh button.
 
 ### Response Panel
 
-[[img/ui-response.png]]
+[[img/ui-response.png|width=634px]]
 
 **[14]** Response presentation selector tabs, **[15]** response in currently selected presentation.
 
