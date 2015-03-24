@@ -43,7 +43,7 @@ Application Instance | `pem.APS.getApplicationInstanceToken` | _application_inst
 Subscription | `pem.APS.getSubscriptionToken` | _subscription_id_
 Service Template | `pem.APS.getServiceTemplateToken` | _service_template_id_
 
-Full description of these and other PA API methods can be found in the [corresponding guide ](http://download.pa.parallels.com/pa/6.0/doc/poa/POA%20Public%20API%20Reference/poa_6.0_public_api_reference.pdf).
+Full description of these and other PA API methods can be found in the [corresponding guide](http://download.pa.parallels.com/pa/6.0/doc/poa/POA%20Public%20API%20Reference/poa_6.0_public_api_reference.pdf).
 
 Token type is chosen via drop-down menu in panel <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[10]</a> on the left and parameters are entered in the field on the right.
 
@@ -57,7 +57,15 @@ In that case, the request to PA API will contain `1000001` as `account_id` and `
 
 [[img/token-in-ui.png|width=637px]]
 
+Basically, when you've selected token type and entered the parameters, you need to choose where to send the token fetching request (PA API URL) and specify HTTP authentication credentials in fields (fields <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[8]</a> and <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[9]</a>) [[if they are necessary|Frequently-Asked-Questions#why-do-you-have-username-and-password-fields-9-it-seems-to-work-fine-without-them]] (they are the **same crdentials you use on PA login screen in the browser**, most of the time, `admin` user's credentials are used):
+
+[[img/pa-api-parameters-example.png]]
+
+* **Note:** Field <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[8]</a> will be auto-filled to default value each time hostname in field <a href="UI-&-Basic-Usage#request-panel" target="_blank">[4]</a> is updated. On the picture above, the value was auto-filled from `http://mn:8080/aps/2/resources/` in field <a href="UI-&-Basic-Usage#request-panel" target="_blank">[4]</a>.
+
 ## cURL Integration
+
+Another functionality original RESTClient already had and that was expanded by this fork is **cURL integration**.
 
 ## Bookmarks
 
