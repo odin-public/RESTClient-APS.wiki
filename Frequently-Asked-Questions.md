@@ -33,3 +33,11 @@ If you are an **individual**, I suggest using `stable` release channel (it can b
 Not at that time. My humble opinion on this is that Chrome can not be considered a good browser.
 
 If someone wants to make that happen, I will gladly provide any information that may help in developing such an extension.
+
+## Why do you have `Username` and `Password` fields <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[9]</a>? It seems to work fine without them.
+
+It only works fine because authentication is disabled for PA API (that is usually done on testing environments, unlike the picture below, host whitelist is also enabled when that is the case):
+
+[[img/pa-api-noauth.png]]
+
+_It is always better to have this feature and not need it than need it and not have it_.
