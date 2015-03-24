@@ -63,6 +63,15 @@ Basically, when you've selected token type and entered the parameters, you need 
 
 * **Note:** Field <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[8]</a> will be auto-filled to default value each time hostname in field <a href="UI-&-Basic-Usage#request-panel" target="_blank">[4]</a> is updated. On the picture above, the value was auto-filled from `http://mn:8080/aps/2/resources/` in field <a href="UI-&-Basic-Usage#request-panel" target="_blank">[4]</a>.
 
+The last feature of APS panel is **APS mode selector** <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[7]</a>. It defines 3 modes of operation for APS functionality of this extension:
+
+* **Disabled**. Stock RESTClient experience. No `APS-Token` HTTP header is sent and no token fetching takes place.
+* **Manual refresh.** `APS-Token` header is sent on every request with value from field <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[12]</a> (you can paste your own token there as well). Token fetching occurs only upon pressing `Refresh Token` button <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[13]</a>.
+* **Refresh every [[25|Frequently-Asked-Questions#why-is-auto-refresh-mode-set-to-25-minutes-why-not-20-15-or-75-minutes-instead]] minutes.** A timer that tracks token fetching is introduced. Whenever its value reaches `0` (`25` minutes expire), upon pressing main `Send` button <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a>, a token fetch is performed with currently set parameters and then main HTTP request is sent with that token. This timer is reset (set to `0`) each time when:
+ * Hostname in main URL field <a href="UI-&-Basic-Usage#request-panel" target="_blank">[4]</a>.
+ * Different token type is selected in selector <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[10]</a>.
+ * Parameters are changed in text field <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[10]</a>.
+
 ## cURL Integration
 
 Another functionality original RESTClient already had and that was expanded by this fork is **cURL integration**.
