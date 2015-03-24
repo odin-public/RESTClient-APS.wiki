@@ -55,7 +55,7 @@ In that case, the request to PA API will contain `1000001` as `account_id` and `
 
 * **Note:** When using browser to access an APS screen in Customer CP, user is given a token that is equivalent to one that is attained by sending the request in the picture just above (both parameters need to be adjusted accordingly):
 
-[[img/token-in-ui.png]]
+[[img/token-in-ui.png|width=634px]]
 
 ## cURL Integration
 
