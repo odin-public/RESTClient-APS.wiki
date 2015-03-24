@@ -76,8 +76,8 @@ The last feature of APS panel is **APS mode selector** <a href="UI-&-Basic-Usage
 
 Another functionality original RESTClient already had and that was expanded by this fork is **cURL integration**.
 
-## Bookmarks
+## Bookmarks & History
 
-## History
+## Keyboard shortcuts
 
 ## Auto Updater
