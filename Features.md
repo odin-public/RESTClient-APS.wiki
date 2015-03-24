@@ -45,7 +45,7 @@ Service Template | `pem.APS.getServiceTemplateToken` | _service_template_id_
 
 Full description of these and other PA API methods can be found in the [corresponding guide ](http://download.pa.parallels.com/pa/6.0/doc/poa/POA%20Public%20API%20Reference/poa_6.0_public_api_reference.pdf).
 
-Token type is chosen via drop-down menu in panel <a href="UI-&-Basic-Usage#top-menu-bar" target="_blank">[10]</a> on the left and parameters are entered in the field on the right.
+Token type is chosen via drop-down menu in panel <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[10]</a> on the left and parameters are entered in the field on the right.
 
 Parameters are typed into a simple text field **separated by space**. For example, you have selected a type and entered some parameters:
 
@@ -55,7 +55,7 @@ In that case, the request to PA API will contain `1000001` as `account_id` and `
 
 * **Note:** When using browser to access an APS screen in Customer CP, user is given a token that is equivalent to one that is attained by sending the request in the picture just above (both parameters need to be adjusted accordingly):
 
- [[img/token-in-ui.png]]
+[[img/token-in-ui.png]]
 
 ## cURL Integration
 
