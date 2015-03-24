@@ -74,7 +74,19 @@ The last feature of APS panel is **APS mode selector** <a href="UI-&-Basic-Usage
 
 ## cURL Integration
 
-Another functionality original RESTClient already had and that was expanded by this fork is **cURL integration**.
+Another functionality original RESTClient already had and that was expanded by this fork is **cURL integration**. The basic idea is that user can always **get a representation of currently set up HTTP request as a string that represents the corresponding [cURL](http://curl.haxx.se/) command**.
+
+RESTClient APS expands on this idea by adding this functionality for APS panel (token fetching request) as well. **This allows you to fetch token from hosts other than your machine (the ones where PA API is accessible from).**
+
+To activate cURL integration, enable it from the `Settings` menu :
+
+[[img/settings-curl.png]]
+
+After that, cURL fields <a href="UI-&-Basic-Usage#curl-panel" target="_blank">[16]</a> and <a href="UI-&-Basic-Usage#curl-panel" target="_blank">[17]</a> will be shown:
+
+[[img/curl-integration-fields.png]]
+
+You can use manual refresh buttons (refresh icons next to each fields) to re-construct cURL string from the request that is currently set up. Also, upon pressing main `Send` button <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a>, field <a href="UI-&-Basic-Usage#curl-panel" target="_blank">[16]</a> will be refreshed, same goes for `Refresh Token` button <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[13]</a> and field <a href="UI-&-Basic-Usage#curl-panel" target="_blank">[17]</a>.
 
 ## Bookmarks & History
 
