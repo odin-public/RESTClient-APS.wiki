@@ -44,4 +44,4 @@ _It is always better to have this feature and not need it than need it and not h
 
 ## Why is auto-refresh mode set to 25 minutes? Why not 20, 15 or 7.5 minutes instead?
 
-That is because APS token expires every 30 minutes by default and therefore slightly lower timeout was chosen here. [Read more about it here](http://kb.sp.parallels.com/en/124302).
+That is because APS token expires every `30` minutes by default and therefore slightly lower timeout was chosen here. [Read more about it here](http://kb.sp.parallels.com/en/124302).
