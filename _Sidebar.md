@@ -10,8 +10,8 @@
 * [[Basic RESTClient|Features#basic-restclient]]
 * [[APS Token Fetching|Features#aps-token-fetching]]
 * [[cURL Integration|Features#curl-integration]]
-* [[Bookmarks|[Features#bookmarks]]
-* [[History|[Features#history]]
+* [[Bookmarks|Features#bookmarks]]
+* [[History|Features#history]]
 * [[Auto Updater|[Features#auto-updater]]
 * [[Other...|Features#other-features]]
 
