@@ -12,7 +12,7 @@
 * [[cURL Integration|Features#curl-integration]]
 * [[Bookmarks|Features#bookmarks]]
 * [[History|Features#history]]
-* [[Auto Updater|[Features#auto-updater]]
+* [[Auto Updater|Features#auto-updater]]
 * [[Other...|Features#other-features]]
 
 **Application Packaging Standard**
