@@ -88,6 +88,10 @@ After that, cURL fields <a href="UI-&-Basic-Usage#curl-panel" target="_blank">[1
 
 You can use manual refresh buttons (refresh icons next to each fields) to re-construct cURL string from the request that is currently set up. Also, upon pressing main `Send` button <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a>, field <a href="UI-&-Basic-Usage#curl-panel" target="_blank">[16]</a> will be refreshed, same goes for `Refresh Token` button <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[13]</a> and field <a href="UI-&-Basic-Usage#curl-panel" target="_blank">[17]</a>.
 
+Strings from these fields can be copied to a shell (e.g. `bash`) verbatim and executed right away to fire the same request as was set up in RESTClient APS (_token fetching cURL string also has a filter which strips useless data and only leaves token_):
+
+[[img/token-fetching-curl.png]]
+
 ## Bookmarks & History
 
 ## Keyboard Shortcuts
