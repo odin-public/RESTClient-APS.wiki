@@ -8,11 +8,11 @@
 
 **Features**
 * [[Basic RESTClient|Features#basic-restclient]]
-* [[APS Token Fetching|[Feature]-APS-Token-Fetching]]
-* [[cURL Integration|[Feature]-cURL-Integration]]
-* [[Bookmarks|[Feature]-Bookmarks]]
-* [[History|[Feature]-History]]
-* [[Auto Updater|[[Feature]-Auto-Updater]]
+* [[APS Token Fetching|Features#aps-token-fetching]]
+* [[cURL Integration|Features#curl-integration]]
+* [[Bookmarks|[Features#bookmarks]]
+* [[History|[Features#history]]
+* [[Auto Updater|[Features#auto-updater]]
 * [[Other...|Features#other-features]]
 
 **Application Packaging Standard**
