@@ -94,6 +94,10 @@ Strings from these fields can be copied to a shell (e.g. `bash`) verbatim and ex
 
 ## Bookmarks & History
 
+The other pretty useful features are history and bookmarks. They allow you to save the requests that were issued at some point in time so you can return and re-issue them later.
+
+Whenever the main `Send` button <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a> is pressed, 
+
 ## Keyboard Shortcuts
 
 ## Auto Updater
