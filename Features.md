@@ -94,9 +94,9 @@ Strings from these fields can be copied to a shell (e.g. `bash`) verbatim and ex
 
 ## Bookmarks & History
 
-The other pretty useful features are history and bookmarks. They allow you to save the requests that were issued at some point in time so you can return and re-issue them later.
+The other pretty useful features are **history** and **bookmarks**. They allow you to save the requests that were issued at some point in time so you can return and re-issue them later.
 
-Whenever the main `Send` button <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a> is pressed, the Firefox URL bar will be updated with a hash of a current request:
+First let's look at the **history** feature. Whenever the main `Send` button <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a> is pressed, the Firefox URL bar will be updated with a hash of a current request:
 
 [[img/history-hash.png]]
 
@@ -106,7 +106,7 @@ All input fields of the current requests will be saved in an SQLite database (`r
 
 [Keyboard shortcuts](#keyboard-shortcuts) can be used to quickly switch between history entries.
 
-Bookmarking feature can be used to have advanced request saving functionality. To bookmark a request, use the `Bookmarks` menu in the top menu bar <a href="UI-&-Basic-Usage#top-menu-bar" target="_blank">[1]</a> and select `Bookmark This Request`. A bookmarking window will appear:
+**Bookmarking** feature can be used to have advanced request saving functionality. To bookmark a request, use the `Bookmarks` menu in the top menu bar <a href="UI-&-Basic-Usage#top-menu-bar" target="_blank">[1]</a> and select `Bookmark This Request`. A bookmarking window will appear:
 
 [[img/bookmark-request.png]]
 
@@ -114,9 +114,9 @@ Enter the name of this request and press `Save` at the bottom. Now if you go bac
 
 [[img/all-bookmarks.png]]
 
-Unlike history, this feature allows you to restore request without looking through all other sent requests and also gives the ability to restore only main parameters (URL, method and body of the request) or the whole parameters (that adds parameters from APS panel).
+Unlike history, bookmarking feature allows you to restore request without looking through all other sent requests and also gives the ability to restore only main parameters (URL, method and body of the request) or the whole parameters (that adds parameters from APS panel).
 
-* **Note:** Bookmarking and history data is separate and you cannot easily restore request that is saved in history using bookmarks (unless you specifically bookmark the request as well). That said, if the RESTClient APS SQLite database is lost, both data sets will be lost without a chance for recovery.
+* **Note:** Bookmarking and history data sets are separate and you cannot easily restore request that is saved in history using bookmarks (unless you specifically bookmark the request as well). That said, if the RESTClient APS SQLite database is lost, both data sets will be lost without a chance for recovery.
 
 ## Keyboard Shortcuts
 
