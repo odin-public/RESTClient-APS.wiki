@@ -2,7 +2,7 @@ The repository this wiki is attached to is considered to be an official RESTClie
 
 :warning: **Do not install browser extensions from untrusted sources!** :warning:
 
-Firefox extensions have far greater access than normal JavaScript code on web pages. Extension's access is almost equal to the access of Firefox itself on your machine (i.e. running an untrusted extension is almost the same as running some shady binary from darknet :open_mouth:).
+> Firefox extensions have far greater access than normal JavaScript code on web pages. Extension's access is almost equal to the access of Firefox itself on your machine (i.e. running an untrusted extension is almost the same as running some shady binary from darknet :open_mouth:).
 
 To install the extension from TLS-secured source (GitHub repository), simply navigate to the `Releases` section of the official repository, select a release and click on the attached `.xpi` file:
 
