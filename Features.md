@@ -153,6 +153,8 @@ There are several keyboard shortcuts available for the user when working with RE
 
 Auto updater allows the user to know when update for RESTClient APS has been released. This feature was introduced in **version 1.2**.
 
+As a reminder, the only trusted source of the RESTClient APS extension is its GitHub repository (the one this wiki is attached to), [[do not install this extension from any other sources|Installation]].
+
 RESTClient will periodically check for updates and if the official repository (the one this wiki is attached to) has a new update, several UI elements will change. Updater button will be shown near the `Settings` menu <a href="UI-&-Basic-Usage#top-menu-bar" target="_blank">[2]</a>:
 
 [[img/updater-button.png]]
