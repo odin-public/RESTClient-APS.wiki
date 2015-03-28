@@ -72,11 +72,11 @@ The last feature of APS panel is **APS mode selector** <a href="UI-&-Basic-Usage
  * Different token type is selected in selector <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[10]</a>.
  * Parameters are changed in text field <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[10]</a>.
 
-## cURL Integration (v1.2)
+## cURL Integration
 
 Another functionality original RESTClient already had and that was expanded by this fork is **cURL integration**. The basic idea is that user can always **get a representation of currently set up HTTP request as a string that represents the corresponding [cURL](http://curl.haxx.se/) command**.
 
-RESTClient APS expands on this idea by adding this functionality for APS panel (token fetching request) as well. **This allows you to fetch token from hosts other than your machine (the ones where PA API is accessible from).**
+RESTClient APS expands on this idea **(since v1.2)** by adding this functionality for APS panel (token fetching request) as well. **This allows you to fetch token from hosts other than your machine (the ones where PA API is accessible from).**
 
 To activate cURL integration, enable it from the `Settings` menu :
 
@@ -92,9 +92,9 @@ Strings from these fields can be copied to a shell (e.g. `bash`) verbatim and ex
 
 [[img/token-fetching-curl.png]]
 
-## Bookmarks & History (v1.2)
+## Bookmarks & History
 
-The other pretty useful features are **history** and **bookmarks**. They allow you to save the requests that were issued at some point in time so you can return and re-issue them later.
+The other pretty useful features are **history** and **bookmarks**. They allow you to save the requests that were issued at some point in time so you can return and re-issue them later. These two features were adjusted to work properly with APS functionality **since v1.2**.
 
 First let's look at the **history** feature. Whenever the main `Send` button <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a> is pressed, the Firefox URL bar will be updated with a hash of a current request:
 
