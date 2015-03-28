@@ -78,7 +78,7 @@ Another functionality original RESTClient already had and that was expanded by t
 
 RESTClient APS expands on this idea **(since v1.2)** by adding this functionality for APS panel (token fetching request) as well. **This allows you to fetch token from hosts other than your machine (the ones where PA API is accessible from).**
 
-To activate cURL integration, enable it from the `Settings` menu :
+To activate cURL integration, enable it from the `Settings` menu <a href="UI-&-Basic-Usage#top-menu-bar" target="_blank">[2]</a>:
 
 [[img/settings-curl.png]]
 
@@ -124,7 +124,7 @@ There are several keyboard shortcuts available for the user when working with RE
 
 * Send main request **(v1.1)**
 
- Pressing `CTRL+Enter` is the same as pressing the main `SEND` [2] button. Even when inside request body or URL editor.
+ Pressing `CTRL+Enter` is the same as pressing the main `Send` <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a> button. Even when the focus is inside request body or URL input fields.
 
 * Switch to ...
 
@@ -149,4 +149,22 @@ There are several keyboard shortcuts available for the user when working with RE
 
  `Arrow-Left` is the same as pressing `Back` in Firefox, and `Arrow-Right` is `Forward`.
 
-## Auto Updater (v1.2)
+## Auto Updater
+
+Auto updater allows the user to know when update for RESTClient APS has been released. This feature was introduced in **version 1.2**.
+
+RESTClient will periodically check for updates and if the official repository (the one this wiki is attached to) has a new update, several UI elements will change. Updater button will be shown near the `Settings` menu <a href="UI-&-Basic-Usage#top-menu-bar" target="_blank">[2]</a>:
+
+[[img/updater-button.png]]
+
+The title of RESTClient tab will also be changed:
+
+[[img/updater-title.png]]
+
+When you click the updater button, you will be presented with several links (_each opens in a new tab_) related to this update:
+
+[[img/updater-menu.png]]
+
+The fastest way to **download new update** is to click `Download: restclient-aps.xpi`, this will download the `.xpi` file from GitHub and install it with user's confirmation. As usual, you will need to **restart Firefox** after the installation.
+
+## Other Features
