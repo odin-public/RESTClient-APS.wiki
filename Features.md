@@ -151,7 +151,7 @@ There are several keyboard shortcuts available for the user when working with RE
 
 ## Auto Updater
 
-Auto updater allows the user to know when update for RESTClient APS has been released. This feature was introduced in **version 1.2**.
+Auto updater alerts the user when the official update for RESTClient APS is released. This feature was introduced in **version 1.2**.
 
 As a reminder, the only trusted source of the RESTClient APS extension is its GitHub repository (the one this wiki is attached to), [[do not install this extension from any other sources|Installation]].
 
@@ -170,3 +170,6 @@ When you click the updater button, you will be presented with several links (_ea
 The fastest way to **download new update** is to click `Download: restclient-aps.xpi`, this will download the `.xpi` file from GitHub and install it with user's confirmation. As usual, you will need to **restart Firefox** after the installation.
 
 ## Other Features
+
+* **Request Execution Timer**
+* **Text Area Auto Resize** 
