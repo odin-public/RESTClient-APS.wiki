@@ -72,7 +72,7 @@ The last feature of APS panel is **APS mode selector** <a href="UI-&-Basic-Usage
  * Different token type is selected in selector <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[10]</a>.
  * Parameters are changed in text field <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[10]</a>.
 
-## cURL Integration
+## cURL Integration (v1.2)
 
 Another functionality original RESTClient already had and that was expanded by this fork is **cURL integration**. The basic idea is that user can always **get a representation of currently set up HTTP request as a string that represents the corresponding [cURL](http://curl.haxx.se/) command**.
 
@@ -92,7 +92,7 @@ Strings from these fields can be copied to a shell (e.g. `bash`) verbatim and ex
 
 [[img/token-fetching-curl.png]]
 
-## Bookmarks & History
+## Bookmarks & History (v1.2)
 
 The other pretty useful features are **history** and **bookmarks**. They allow you to save the requests that were issued at some point in time so you can return and re-issue them later.
 
@@ -100,7 +100,7 @@ First let's look at the **history** feature. Whenever the main `Send` button <a 
 
 [[img/history-hash.png]]
 
-All input fields of the current requests will be saved in an SQLite database (`restclient.sqlite` in Firefox profile folder) and then, **you can use Firefox's native forward/back controls to switch between previously sent requests**. 
+All input fields of the current requests will be saved in an SQLite database (`restclient.sqlite` in Firefox profile folder) and then, **you can use Firefox's native forward/back controls to switch between previously sent requests**. Also there are [keyboard shortcuts](#keyboard-shortcuts) that can be used to switch history entries.
 
 * **Note:** Switching between requests restores all fields (including APS ones) from an SQLite database. If you make some changes to the current request and then switch to other history entry using forward/back controls, all changes will be lost (as they are preserved only upon pressing the main `Send` button <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a>)
 
@@ -120,4 +120,33 @@ Unlike history, bookmarking feature allows you to restore request without lookin
 
 ## Keyboard Shortcuts
 
-## Auto Updater
+There are several keyboard shortcuts available for the user when working with RESTClient APS.
+
+* Send main request **(v1.1)**
+
+ Pressing `CTRL+Enter` is the same as pressing the main `SEND` [2] button. Even when inside request body or URL editor.
+
+* Switch to ...
+
+ * URL field: `U`
+ * Request method: `M`
+ * Request body: `B`
+
+* Toggle response representations
+
+ * Response Headers: `1`
+ * Response Body (Raw): `2`
+ * Response Body (Highlight): `3`
+ * Response Body (Preview): `4`
+
+* Toggle panels
+
+  * APS: `ALT+A`
+  * Request: `ALT+Q`
+  * Response: `ALT+S`
+
+* History
+
+ `Arrow-Left` is the same as pressing `Back` in Firefox, and `Arrow-Right` is `Forward`.
+
+## Auto Updater (v1.2)
