@@ -171,5 +171,10 @@ The fastest way to **download new update** is to click `Download: restclient-aps
 
 ## Other Features
 
-* **Request Execution Timer**
-* **Text Area Auto Resize** 
+* **Request Execution Timer**. You can enable it in the `Settings` menu <a href="UI-&-Basic-Usage#top-menu-bar" target="_blank">[2]</a>. Then, after you send a request, a small bar at the bottom will show you how long did it take:
+
+ [[img/request-execution-timer.png]]
+
+* **Text Area Auto Resize**. After enabling it in the `Settings` menu <a href="UI-&-Basic-Usage#top-menu-bar" target="_blank">[2]</a>, request body <a href="UI-&-Basic-Usage#request-panel" target="_blank">[6]</a> and cURL fields <a href="UI-&-Basic-Usage#curl-panel" target="_blank">[16]</a>, <a href="UI-&-Basic-Usage#curl-panel" target="_blank">[17]</a> will be resized automatically when their content changes. Resize handles will be removed:
+
+ [[img/ta-autoresize.png]]
