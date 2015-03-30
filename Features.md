@@ -8,16 +8,16 @@ RESTClient APS is a fork that is designed to be non-intrusive and therefore prov
 
 **The most basic workflow to send HTTP request would be:**
 
-1. Select the request method in <a href="UI-&-Basic-Usage#request-panel" target="_blank">[3]</a>.
-2. Enter the request URL in <a href="UI-&-Basic-Usage#request-panel" target="_blank">[4]</a>.
-3. If you want to include request body (e.g. for `POST` request), enter the text in <a href="UI-&-Basic-Usage#request-panel" target="_blank">[6]</a>.
-4. Press the main request sending button <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a>.
+1. Select the request method in <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[3]</a>.
+2. Enter the request URL in <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[4]</a>.
+3. If you want to include request body (e.g. for `POST` request), enter the text in <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[6]</a>.
+4. Press the main request sending button <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[5]</a>.
 
 [[img/send-basic-request.png]]
 
-The response panel <a href="UI-&-Basic-Usage#response-panel" target="_blank">[15]</a>, will fill up with data and you can use its tabs <a href="UI-&-Basic-Usage#response-panel" target="_blank">[14]</a> to switch between representations.
+The response panel <a href="UI-&-Basic-Usage#response-panel" target="restclientApsUI">[15]</a>, will fill up with data and you can use its tabs <a href="UI-&-Basic-Usage#response-panel" target="restclientApsUI">[14]</a> to switch between representations.
 
-Another basic RESTClient feature is the ability to add any custom headers you may want to your request. Just select `Headers -> Custom Header` in the menu <a href="UI-&-Basic-Usage#top-menu-bar" target="_blank">[1]</a>.
+Another basic RESTClient feature is the ability to add any custom headers you may want to your request. Just select `Headers -> Custom Header` in the menu <a href="UI-&-Basic-Usage#top-menu-bar" target="restclientApsUI">[1]</a>.
 
 If you are looking for additions to your HTTP debugging stack, I'd highly recommend [Fiddler](http://www.telerik.com/download/fiddler) (for cases when you want to capture requests sent by something other than browser extensions).
 
@@ -45,7 +45,7 @@ Service Template | `pem.APS.getServiceTemplateToken` | _service_template_id_
 
 Full description of these and other PA API methods can be found in the [corresponding guide](http://download.pa.parallels.com/pa/6.0/doc/poa/POA%20Public%20API%20Reference/poa_6.0_public_api_reference.pdf).
 
-Token type is chosen via drop-down menu in panel <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[10]</a> on the left and parameters are entered in the field on the right.
+Token type is chosen via drop-down menu in panel <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[10]</a> on the left and parameters are entered in the field on the right.
 
 Parameters are typed into a simple text field **separated by space**. For example, you have selected a type and entered some parameters:
 
@@ -57,20 +57,20 @@ In that case, the request to PA API will contain `1000001` as `account_id` and `
 
 [[img/token-in-ui.png|width=637px]]
 
-Basically, when you've selected token type and entered the parameters, you need to choose where to send the token fetching request (PA API URL) and specify HTTP authentication credentials in fields <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[8]</a> and <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[9]</a> [[if they are necessary|Frequently-Asked-Questions#why-do-you-have-username-and-password-fields-9-on-aps-panel-it-seems-to-work-fine-without-them]] (they are the **same crdentials you use on PA login screen in the browser**, most of the time, `admin` user's credentials are used):
+Basically, when you've selected token type and entered the parameters, you need to choose where to send the token fetching request (PA API URL) and specify HTTP authentication credentials in fields <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[8]</a> and <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[9]</a> [[if they are necessary|Frequently-Asked-Questions#why-do-you-have-username-and-password-fields-9-on-aps-panel-it-seems-to-work-fine-without-them]] (they are the **same crdentials you use on PA login screen in the browser**, most of the time, `admin` user's credentials are used):
 
 [[img/pa-api-parameters-example.png]]
 
-* **Note:** Field <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[8]</a> will be auto-filled to default value each time hostname in field <a href="UI-&-Basic-Usage#request-panel" target="_blank">[4]</a> is updated. On the picture above, the value was auto-filled from `http://mn:8080/aps/2/resources/` in field <a href="UI-&-Basic-Usage#request-panel" target="_blank">[4]</a>.
+* **Note:** Field <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[8]</a> will be auto-filled to default value each time hostname in field <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[4]</a> is updated. On the picture above, the value was auto-filled from `http://mn:8080/aps/2/resources/` in field <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[4]</a>.
 
-The last feature of APS panel is **APS mode selector** <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[7]</a>. It defines 3 modes of operation for APS functionality of this extension:
+The last feature of APS panel is **APS mode selector** <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[7]</a>. It defines 3 modes of operation for APS functionality of this extension:
 
 * **Disabled**. Stock RESTClient experience. No `APS-Token` HTTP header is sent and no token fetching takes place.
-* **Manual refresh.** `APS-Token` header is sent on every request with value from field <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[12]</a> (you can paste your own token there as well). Token fetching occurs only upon pressing `Refresh Token` button <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[13]</a>.
-* **Refresh every [[25|Frequently-Asked-Questions#why-is-auto-refresh-mode-set-to-25-minutes-why-not-20-15-or-75-minutes-instead]] minutes.** A timer that tracks token fetching is introduced. Whenever its value reaches `0` (`25` minutes expire), upon pressing main `Send` button <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a>, a token fetch is performed with currently set parameters and then main HTTP request is sent with that token. This timer is reset (set to `0`) each time when:
- * Hostname in main URL field <a href="UI-&-Basic-Usage#request-panel" target="_blank">[4]</a>.
- * Different token type is selected in selector <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[10]</a>.
- * Parameters are changed in text field <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[10]</a>.
+* **Manual refresh.** `APS-Token` header is sent on every request with value from field <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[12]</a> (you can paste your own token there as well). Token fetching occurs only upon pressing `Refresh Token` button <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[13]</a>.
+* **Refresh every [[25|Frequently-Asked-Questions#why-is-auto-refresh-mode-set-to-25-minutes-why-not-20-15-or-75-minutes-instead]] minutes.** A timer that tracks token fetching is introduced. Whenever its value reaches `0` (`25` minutes expire), upon pressing main `Send` button <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[5]</a>, a token fetch is performed with currently set parameters and then main HTTP request is sent with that token. This timer is reset (set to `0`) each time when:
+ * Hostname in main URL field <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[4]</a>.
+ * Different token type is selected in selector <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[10]</a>.
+ * Parameters are changed in text field <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[10]</a>.
 
 ## cURL Integration
 
@@ -78,15 +78,15 @@ Another functionality original RESTClient already had and that was expanded by t
 
 RESTClient APS expands on this idea **(since v1.2)** by adding this functionality for APS panel (token fetching request) as well. **This allows you to fetch token from hosts other than your machine (the ones where PA API is accessible from).**
 
-To activate cURL integration, enable it from the `Settings` menu <a href="UI-&-Basic-Usage#top-menu-bar" target="_blank">[2]</a>:
+To activate cURL integration, enable it from the `Settings` menu <a href="UI-&-Basic-Usage#top-menu-bar" target="restclientApsUI">[2]</a>:
 
 [[img/settings-curl.png]]
 
-After that, cURL fields <a href="UI-&-Basic-Usage#curl-panel" target="_blank">[16]</a> and <a href="UI-&-Basic-Usage#curl-panel" target="_blank">[17]</a> will be shown:
+After that, cURL fields <a href="UI-&-Basic-Usage#curl-panel" target="restclientApsUI">[16]</a> and <a href="UI-&-Basic-Usage#curl-panel" target="restclientApsUI">[17]</a> will be shown:
 
 [[img/curl-integration-fields.png]]
 
-You can use manual refresh buttons (refresh icons next to each fields) to re-construct cURL string from the request that is currently set up. Also, upon pressing main `Send` button <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a>, field <a href="UI-&-Basic-Usage#curl-panel" target="_blank">[16]</a> will be refreshed, same goes for `Refresh Token` button <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[13]</a> and field <a href="UI-&-Basic-Usage#curl-panel" target="_blank">[17]</a>.
+You can use manual refresh buttons (refresh icons next to each fields) to re-construct cURL string from the request that is currently set up. Also, upon pressing main `Send` button <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[5]</a>, field <a href="UI-&-Basic-Usage#curl-panel" target="restclientApsUI">[16]</a> will be refreshed, same goes for `Refresh Token` button <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[13]</a> and field <a href="UI-&-Basic-Usage#curl-panel" target="restclientApsUI">[17]</a>.
 
 Strings from these fields can be copied to a shell (e.g. `bash`) verbatim and executed right away to fire the same request as was set up in RESTClient APS (_token fetching cURL string also has a filter which strips useless data and only leaves token_):
 
@@ -96,17 +96,17 @@ Strings from these fields can be copied to a shell (e.g. `bash`) verbatim and ex
 
 The other pretty useful features are **history** and **bookmarks**. They allow you to save the requests that were issued at some point in time so you can return and re-issue them later. These two features were adjusted to work properly with APS functionality **since v1.2**.
 
-First let's look at the **history** feature. Whenever the main `Send` button <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a> is pressed, the Firefox URL bar will be updated with a hash of a current request:
+First let's look at the **history** feature. Whenever the main `Send` button <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[5]</a> is pressed, the Firefox URL bar will be updated with a hash of a current request:
 
 [[img/history-hash.png]]
 
 All input fields of the current requests will be saved in an SQLite database (`restclient.sqlite` in Firefox profile folder) and then, **you can use Firefox's native forward/back controls to switch between previously sent requests**. Also there are [keyboard shortcuts](#keyboard-shortcuts) that can be used to switch history entries.
 
-* **Note:** Switching between requests restores all fields (including APS ones) from an SQLite database. If you make some changes to the current request and then switch to other history entry using forward/back controls, all changes will be lost (as they are preserved only upon pressing the main `Send` button <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a>)
+* **Note:** Switching between requests restores all fields (including APS ones) from an SQLite database. If you make some changes to the current request and then switch to other history entry using forward/back controls, all changes will be lost (as they are preserved only upon pressing the main `Send` button <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[5]</a>)
 
 [Keyboard shortcuts](#keyboard-shortcuts) can be used to quickly switch between history entries.
 
-**Bookmarking** feature can be used to have advanced request saving functionality. To bookmark a request, use the `Bookmarks` menu in the top menu bar <a href="UI-&-Basic-Usage#top-menu-bar" target="_blank">[1]</a> and select `Bookmark This Request`. A bookmarking window will appear:
+**Bookmarking** feature can be used to have advanced request saving functionality. To bookmark a request, use the `Bookmarks` menu in the top menu bar <a href="UI-&-Basic-Usage#top-menu-bar" target="restclientApsUI">[1]</a> and select `Bookmark This Request`. A bookmarking window will appear:
 
 [[img/bookmark-request.png]]
 
@@ -124,7 +124,7 @@ There are several keyboard shortcuts available for the user when working with RE
 
 * Send main request **(v1.1)**
 
- Pressing `CTRL+Enter` is the same as pressing the main `Send` <a href="UI-&-Basic-Usage#request-panel" target="_blank">[5]</a> button. Even when the focus is inside request body or URL input fields.
+ Pressing `CTRL+Enter` is the same as pressing the main `Send` <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[5]</a> button. Even when the focus is inside request body or URL input fields.
 
 * Switch to ...
 
@@ -155,7 +155,7 @@ Auto updater alerts the user when the official update for RESTClient APS is rele
 
 As a reminder, the only trusted source of the RESTClient APS extension is its GitHub repository (the one this wiki is attached to), [[do not install this extension from any other sources|Installation]].
 
-RESTClient will periodically check for updates and if the official repository (the one this wiki is attached to) has a new update, several UI elements will change. Updater button will be shown near the `Settings` menu <a href="UI-&-Basic-Usage#top-menu-bar" target="_blank">[2]</a>:
+RESTClient will periodically check for updates and if the official repository (the one this wiki is attached to) has a new update, several UI elements will change. Updater button will be shown near the `Settings` menu <a href="UI-&-Basic-Usage#top-menu-bar" target="restclientApsUI">[2]</a>:
 
 [[img/updater-button.png]]
 
@@ -171,10 +171,10 @@ The fastest way to **download new update** is to click `Download: restclient-aps
 
 ## Other Features
 
-* **Request Execution Timer**. You can enable it in the `Settings` menu <a href="UI-&-Basic-Usage#top-menu-bar" target="_blank">[2]</a>. Then, after you send a request, a small bar at the bottom will show you how long did it take:
+* **Request Execution Timer**. You can enable it in the `Settings` menu <a href="UI-&-Basic-Usage#top-menu-bar" target="restclientApsUI">[2]</a>. Then, after you send a request, a small bar at the bottom will show you how long did it take:
 
  [[img/request-execution-timer.png]]
 
-* **Text Area Auto Resize**. After enabling it in the `Settings` menu <a href="UI-&-Basic-Usage#top-menu-bar" target="_blank">[2]</a>, request body <a href="UI-&-Basic-Usage#request-panel" target="_blank">[6]</a> and cURL fields <a href="UI-&-Basic-Usage#curl-panel" target="_blank">[16]</a>, <a href="UI-&-Basic-Usage#curl-panel" target="_blank">[17]</a> will be resized automatically when their content changes. Resize handles will be removed:
+* **Text Area Auto Resize**. After enabling it in the `Settings` menu <a href="UI-&-Basic-Usage#top-menu-bar" target="restclientApsUI">[2]</a>, request body <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[6]</a> and cURL fields <a href="UI-&-Basic-Usage#curl-panel" target="restclientApsUI">[16]</a>, <a href="UI-&-Basic-Usage#curl-panel" target="restclientApsUI">[17]</a> will be resized automatically when their content changes. Resize handles will be removed:
 
  [[img/ta-autoresize.png]]
