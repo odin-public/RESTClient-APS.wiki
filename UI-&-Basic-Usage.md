@@ -46,21 +46,21 @@ Some basic usage patterns are discussed below.
 
 The main function that is added for this fork of RESTClient is an **ability to retrieve APS security token automatically through POA API**. This, is, of course, only possible if the said API is accessible from your own machine ([[more|Features#aps-token-fetching]]).
 
-After clicking the button on Firefox bar, you are taken to the main extension screen (**in this wiki, numbers in brackets <a href="UI-&-Basic-Usage#request-panel">[5]</a> will refer to the places on the images above**). Say we have the simplest task as an example:
+After clicking the button on Firefox bar, you are taken to the main extension screen (**in this wiki, numbers in brackets <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[5]</a> will refer to the places on the images above**). Say we have the simplest task as an example:
 
 * We want to retrieve a list of resources available for a user on APSC bus
 
 Here are the steps necessary to do that:
 
-1. First of all, we need to enter APSC URL <a href="UI-&-Basic-Usage#request-panel">[4]</a>:
+1. First of all, we need to enter APSC URL <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[4]</a>:
 
  [[img/ex1-url-panel.png]]
 
- Operation we are trying to perform is done via `GET` verb so no need to adjust anything in the field on the left. As soon as we enter the request URL <a href="UI-&-Basic-Usage#request-panel">[4]</a>, PA API URL <a href="UI-&-Basic-Usage#aps-panel">[8]</a> will be derived from it automatically:
+ Operation we are trying to perform is done via `GET` verb so no need to adjust anything in the field on the left. As soon as we enter the request URL <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[4]</a>, PA API URL <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[8]</a> will be derived from it automatically:
 
  ![[img/ex1-pa-api-url.png]]
 
- You can adjust it manually, but **it will be reset every time a host part of main URL <a href="UI-&-Basic-Usage#request-panel">[4]</a> is changed**.
+ You can adjust it manually, but **it will be reset every time a host part of main URL <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[4]</a> is changed**.
 
 2. Then we need to make sure our PA API parameters are correct.
 
@@ -68,13 +68,13 @@ Here are the steps necessary to do that:
  
  Here, I've specified username and password for authenticating with PA API. PA `admin` account always has API access.
  
- `Token type` <a href="UI-&-Basic-Usage#aps-panel">[10]</a> field is set to `Account[, Subscription]`. This means that with parameter `1` we will get a token for user account with ID of `1` and no subscription filtering will be performed (only 1 parameter is supplied). If I wanted to issue an API call with subscription filtering, I could specify something like `1 2` which would be user with ID `1` and subscription with ID `2`.
+ `Token type` <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[10]</a> field is set to `Account[, Subscription]`. This means that with parameter `1` we will get a token for user account with ID of `1` and no subscription filtering will be performed (only 1 parameter is supplied). If I wanted to issue an API call with subscription filtering, I could specify something like `1 2` which would be user with ID `1` and subscription with ID `2`.
  
  * **Note:** If you want to simulate requests from application's JS UI, you need to choose `Account[, Subscription]` type and **specify both values** like `1000001 1000002`. If you omit the subscription ID (the second number), you may get results different from those JS UI code gets.
 
-3. Next step is to press `Refresh Token` <a href="UI-&-Basic-Usage#aps-panel">[13]</a> button.
+3. Next step is to press `Refresh Token` <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[13]</a> button.
 
- This will initiate the request to PA API and try to retrieve the token we specified. If everything is successful, the `APS Token` <a href="UI-&-Basic-Usage#aps-panel">[12]</a> field will be filled with token:
+ This will initiate the request to PA API and try to retrieve the token we specified. If everything is successful, the `APS Token` <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[12]</a> field will be filled with token:
  
  [[img/ex1-token-panel.png]]
  
@@ -84,10 +84,10 @@ Here are the steps necessary to do that:
 
 4. Now, we retrieved our token.
 
- We can now press the main `Send` <a href="UI-&-Basic-Usage#request-panel">[5]</a> button to ask APS controller for the desired information:
+ We can now press the main `Send` <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[5]</a> button to ask APS controller for the desired information:
  
  [[img/ex1-response-panel.png]]
  
- The main response view <a href="UI-&-Basic-Usage#response-panel">[15]</a> will be populated with the response data and you can use its tabs <a href="UI-&-Basic-Usage#response-panel">[14]</a> to toggle between various representations.
+ The main response view <a href="UI-&-Basic-Usage#response-panel" target="restclientApsUI">[15]</a> will be populated with the response data and you can use its tabs <a href="UI-&-Basic-Usage#response-panel" target="restclientApsUI">[14]</a> to toggle between various representations.
  
 This pretty much sums up basic usage scenario for RESTClient APS. **Head over to [[features]] page to learn more**.
