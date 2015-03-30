@@ -90,4 +90,4 @@ Here are the steps necessary to do that:
  
  The main response view <a href="UI-&-Basic-Usage#response-panel">[15]</a> will be populated with the response data and you can use its tabs <a href="UI-&-Basic-Usage#response-panel">[14]</a> to toggle between various representations.
  
-This pretty much sums up basic usage scenario for RESTClient APS.
+This pretty much sums up basic usage scenario for RESTClient APS. Head over to [[features]] page to learn more.
