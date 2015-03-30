@@ -6,7 +6,7 @@
 * [[UI & Basic Usage|UI-&-Basic-Usage]]
 * [[FAQ|Frequently-Asked-Questions]]
 
-**[[Features]]**
+**Features**
 * [[Basic RESTClient|Features#basic-restclient]]
 * [[APS Token Fetching|Features#aps-token-fetching]]
 * [[cURL Integration|Features#curl-integration]]
