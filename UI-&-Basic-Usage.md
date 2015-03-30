@@ -46,7 +46,7 @@ Some basic usage patterns are discussed below.
 
 The main function that is added for this fork of RESTClient is an **ability to retrieve APS security token automatically through POA API**. This, is, of course, only possible if the said API is accessible from your own machine ([[more|Features#aps-token-fetching]]).
 
-After clicking the button on Firefox bar, you are taken to the main extension screen (**in this wiki, numbers in brackets <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[5]</a> will refer to the places on the images above**). Say we have the simplest task as an example:
+After clicking the button on Firefox bar, you are taken to the main extension screen (_in this wiki, numbers in brackets <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[5]</a> will refer to the places on the images above, they will open in new window and this **window will be scrolled** each time you click on such link_). Say we have the simplest task as an example:
 
 * We want to retrieve a list of resources available for a user on APSC bus
 
