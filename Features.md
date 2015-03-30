@@ -57,7 +57,7 @@ In that case, the request to PA API will contain `1000001` as `account_id` and `
 
 [[img/token-in-ui.png|width=637px]]
 
-Basically, when you've selected token type and entered the parameters, you need to choose where to send the token fetching request (PA API URL) and specify HTTP authentication credentials in fields <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[8]</a> and <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[9]</a> [[if they are necessary|Frequently-Asked-Questions#why-do-you-have-username-and-password-fields-9-it-seems-to-work-fine-without-them]] (they are the **same crdentials you use on PA login screen in the browser**, most of the time, `admin` user's credentials are used):
+Basically, when you've selected token type and entered the parameters, you need to choose where to send the token fetching request (PA API URL) and specify HTTP authentication credentials in fields <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[8]</a> and <a href="UI-&-Basic-Usage#aps-panel" target="_blank">[9]</a> [[if they are necessary|Frequently-Asked-Questions#why-do-you-have-username-and-password-fields-9-on-aps-panel-it-seems-to-work-fine-without-them]] (they are the **same crdentials you use on PA login screen in the browser**, most of the time, `admin` user's credentials are used):
 
 [[img/pa-api-parameters-example.png]]
 
