@@ -178,3 +178,5 @@ The fastest way to **download new update** is to click `Download: restclient-aps
 * **Text Area Auto Resize**. After enabling it in the `Settings` menu <a href="UI-&-Basic-Usage#top-menu-bar" target="restclientApsUI">[2]</a>, request body <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[6]</a> and cURL fields <a href="UI-&-Basic-Usage#curl-panel" target="restclientApsUI">[16]</a>, <a href="UI-&-Basic-Usage#curl-panel" target="restclientApsUI">[17]</a> will be resized automatically when their content changes. Resize handles will be removed:
 
  [[img/ta-autoresize.png]]
+
+* **Controller URL autofill**. If RESTClient APS button is used when the active browser tab contains POA screen, the newly open RESTClient APS screen will have its controller and PA API URL fields pre-filled with values from that tab.
