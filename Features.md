@@ -179,4 +179,4 @@ The fastest way to **download new update** is to click `Download: restclient-aps
 
  [[img/ta-autoresize.png]]
 
-* **Controller URL autofill**. If RESTClient APS button is used when the active browser tab contains POA screen, the newly open RESTClient APS screen will have its controller and PA API URL fields pre-filled with values from that tab.
+* **Controller URL autofill**. If RESTClient APS button is used when the active browser tab contains POA screen, the newly open RESTClient APS screen will have its controller and PA API URL fields pre-filled with values from that tab. This feature was **introduced in version 1.3**.
