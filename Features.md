@@ -25,7 +25,7 @@ If you are looking for additions to your HTTP debugging stack, I'd highly recomm
 
 The core feature of this fork is the ability to **automate fetching of APS authentication token** to ease the debugging of APS-related issues. 
 
-Currently, the only way to do that is to use [PA API](download.pa.parallels.com/pa/6.0/doc/poa/POA%20Public%20API%20Reference/poa_6.0_public_api_reference.pdf). The catch here is that the said API has to be accessible from your machine and that is not always the case, because PA network is often complex and multi-level and having and API (that has no proper permissions model and grants **highest level of access possible without SSH** to anyone who uses it) available from the outside is a huge security risk.
+Currently, the only way to do that is to use [OA API](download.pa.parallels.com/pa/6.0/doc/poa/POA%20Public%20API%20Reference/poa_6.0_public_api_reference.pdf). The catch here is that the said API has to be accessible from your machine and that is not always the case, because OA network is often complex and multi-level and having and API (that has no proper permissions model and grants **highest level of access possible without SSH** to anyone who uses it) available from the outside is a huge security risk.
 
 If the **API is not available from your own machine**, refer to [cURL Integration](#curl-integration) section below to learn of another possibility to fetch token.
 
@@ -33,9 +33,9 @@ There are several types of tokens that RESTClient APS is able to fetch.
 
 [[img/token-types.png]]
 
-All types have their corresponding POA API method and that method, in turn, has its parameters. Here's a rundown of them:
+All types have their corresponding OA API method and that method, in turn, has its parameters. Here's a rundown of them:
 
-Token Type | PA API method | Parameters
+Token Type | OA API method | Parameters
 --- | --- | ---
 Account[, Subscription] | `pem.APS.getAccountToken` | _account_id subscription_id_
 Service User[, Subscription] | `pem.APS.getUserToken` | _user_id subscription_id_
@@ -43,7 +43,7 @@ Application Instance | `pem.APS.getApplicationInstanceToken` | _application_inst
 Subscription | `pem.APS.getSubscriptionToken` | _subscription_id_
 Service Template | `pem.APS.getServiceTemplateToken` | _service_template_id_
 
-Full description of these and other PA API methods can be found in the [corresponding guide](http://download.pa.parallels.com/pa/6.0/doc/poa/POA%20Public%20API%20Reference/poa_6.0_public_api_reference.pdf).
+Full description of these and other OA API methods can be found in the [corresponding guide](http://download.pa.parallels.com/pa/6.0/doc/poa/POA%20Public%20API%20Reference/poa_6.0_public_api_reference.pdf).
 
 Token type is chosen via drop-down menu in panel <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[10]</a> on the left and parameters are entered in the field on the right.
 
@@ -51,13 +51,13 @@ Parameters are typed into a simple text field **separated by space**. For exampl
 
 [[img/token-types-example.png]]
 
-In that case, the request to PA API will contain `1000001` as `account_id` and `1000002` as `subscription_id`. **If we omit the second parameter, it will be sent as `0`**.
+In that case, the request to OA API will contain `1000001` as `account_id` and `1000002` as `subscription_id`. **If we omit the second parameter, it will be sent as `0`**.
 
 * **Note:** When using browser to access an APS screen in Customer CP, user is given a token that is equivalent to one that is attained by sending the request in the picture just above (both parameters need to be adjusted accordingly):
 
 [[img/token-in-ui.png|width=637px]]
 
-Basically, when you've selected token type and entered the parameters, you need to choose where to send the token fetching request (PA API URL) and specify HTTP authentication credentials in fields <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[8]</a> and <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[9]</a> [[if they are necessary|Frequently-Asked-Questions#why-do-you-have-username-and-password-fields-9-on-aps-panel-it-seems-to-work-fine-without-them]] (they are the **same crdentials you use on PA login screen in the browser**, most of the time, `admin` user's credentials are used):
+Basically, when you've selected token type and entered the parameters, you need to choose where to send the token fetching request (OA API URL) and specify HTTP authentication credentials in fields <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[8]</a> and <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[9]</a> [[if they are necessary|Frequently-Asked-Questions#why-do-you-have-username-and-password-fields-9-on-aps-panel-it-seems-to-work-fine-without-them]] (they are the **same crdentials you use on OA login screen in the browser**, most of the time, `admin` user's credentials are used):
 
 [[img/pa-api-parameters-example.png]]
 
@@ -76,7 +76,7 @@ The last feature of APS panel is **APS mode selector** <a href="UI-&-Basic-Usage
 
 Another functionality original RESTClient already had and that was expanded by this fork is **cURL integration**. The basic idea is that user can always **get a representation of currently set up HTTP request as a string that represents the corresponding [cURL](http://curl.haxx.se/) command**.
 
-RESTClient APS expands on this idea **(since v1.2)** by adding this functionality for APS panel (token fetching request) as well. **This allows you to fetch token from hosts other than your machine (the ones where PA API is accessible from).**
+RESTClient APS expands on this idea **(since v1.2)** by adding this functionality for APS panel (token fetching request) as well. **This allows you to fetch token from hosts other than your machine (the ones where OA API is accessible from).**
 
 To activate cURL integration, enable it from the `Settings` menu <a href="UI-&-Basic-Usage#top-menu-bar" target="restclientApsUI">[2]</a>:
 
@@ -179,4 +179,4 @@ The fastest way to **download new update** is to click `Download: restclient-aps
 
  [[img/ta-autoresize.png]]
 
-* **Controller URL autofill**. If RESTClient APS button is used when the active browser tab contains POA screen, the newly open RESTClient APS screen will have its controller and PA API URL fields pre-filled with values from that tab. This feature was **introduced in version 1.3**.
+* **Controller URL autofill**. If RESTClient APS button is used when the active browser tab contains OA screen, the newly open RESTClient APS screen will have its controller and OA API URL fields pre-filled with values from that tab. This feature was **introduced in version 1.3**.

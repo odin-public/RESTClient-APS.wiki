@@ -36,7 +36,7 @@ If someone wants to make that happen, I will gladly provide any information that
 
 ## Why do you have `Username` and `Password` fields <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[9]</a> on APS panel? It seems to work fine without them.
 
-It only works fine because authentication is disabled for PA API (that is usually done on testing environments, unlike the picture below, host whitelist is also enabled when that is the case):
+It only works fine because authentication is disabled for OA API (that is usually done on testing environments, unlike the picture below, host whitelist is also enabled when that is the case):
 
 [[img/pa-api-noauth.png]]
 
@@ -44,4 +44,4 @@ _It is always better to have this feature and not need it than need it and not h
 
 ## Why is auto-refresh mode set to 25 minutes? Why not 20, 15 or 7.5 minutes instead?
 
-That is because APS token expires every `30` minutes by default and therefore slightly lower timeout was chosen here. [Read more about it here](http://kb.sp.parallels.com/en/124302).
+That is because APS token expires every `30` minutes by default and therefore slightly lower timeout was chosen here. [Read more about it here](http://kb.odin.com/en/124302).

@@ -19,7 +19,7 @@
 * [Developer Portal](http://dev.apsstandard.org/develop/)
 * [Documentation](http://doc.apsstandard.org/2.1/)
 
-**Parallels Automation**
-* [5.5 Documentation](http://download.pa.parallels.com/poa/5.5/) ([Billing](http://download.pa.parallels.com/pba/5.5/))
-* [6.0 Documentation](http://download.pa.parallels.com/pa/6.0/doc/)
-* [KB: APS token renewal](http://kb.sp.parallels.com/en/124302)
+**Odin Service Automation**
+* v5.5 [**O**perations **A**utomation](http://download.pa.parallels.com/poa/5.5/) ([**B**illing **A**utomation](http://download.pa.parallels.com/pba/5.5/))
+* v6.0 [OA & BA](http://download.pa.parallels.com/pa/6.0/doc/)
+* [KB: APS token renewal](http://kb.odin.com/en/124302)

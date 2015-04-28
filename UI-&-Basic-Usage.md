@@ -24,7 +24,7 @@ The main UI has several distinct areas:
 
 [[img/ui-aps.png|width=636px]]
 
-**[7]** APS mode selector, **[8]** URL of POA API, **[9]** POA API credentials, **[10]** type of token to fetch, [11] latest token fetcher status message, [12] latest fetched token, [13] manual token refresh button.
+**[7]** APS mode selector, **[8]** URL of OA API, **[9]** OA API credentials, **[10]** type of token to fetch, [11] latest token fetcher status message, [12] latest fetched token, [13] manual token refresh button.
 
 ### Response Panel
 
@@ -44,7 +44,7 @@ Some basic usage patterns are discussed below.
 
 ## Fetching a list of resources available for a certain user on APSC bus
 
-The main function that is added for this fork of RESTClient is an **ability to retrieve APS security token automatically through POA API**. This, is, of course, only possible if the said API is accessible from your own machine ([[more|Features#aps-token-fetching]]).
+The main function that is added for this fork of RESTClient is an **ability to retrieve APS security token automatically through OA API**. This, is, of course, only possible if the said API is accessible from your own machine ([[more|Features#aps-token-fetching]]).
 
 After clicking the button on Firefox bar, you are taken to the main extension screen (_in this wiki, numbers in brackets <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[5]</a> will refer to the places on the images above, they will open in new window and this **window will be scrolled** each time you click on such link_). Say we have the simplest task as an example:
 
@@ -56,17 +56,17 @@ Here are the steps necessary to do that:
 
  [[img/ex1-url-panel.png]]
 
- Operation we are trying to perform is done via `GET` verb so no need to adjust anything in the field on the left. As soon as we enter the request URL <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[4]</a>, PA API URL <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[8]</a> will be derived from it automatically:
+ Operation we are trying to perform is done via `GET` verb so no need to adjust anything in the field on the left. As soon as we enter the request URL <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[4]</a>, OA API URL <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[8]</a> will be derived from it automatically:
 
  ![[img/ex1-pa-api-url.png]]
 
  You can adjust it manually, but **it will be reset every time a host part of main URL <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[4]</a> is changed**.
 
-2. Then we need to make sure our PA API parameters are correct.
+2. Then we need to make sure our OA API parameters are correct.
 
  [[img/ex1-aps-panel.png]]
  
- Here, I've specified username and password for authenticating with PA API. PA `admin` account always has API access.
+ Here, I've specified username and password for authenticating with OA API. OA `admin` account always has API access.
  
  `Token type` <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[10]</a> field is set to `Account[, Subscription]`. This means that with parameter `1` we will get a token for user account with ID of `1` and no subscription filtering will be performed (only 1 parameter is supplied). If I wanted to issue an API call with subscription filtering, I could specify something like `1 2` which would be user with ID `1` and subscription with ID `2`.
  
@@ -74,7 +74,7 @@ Here are the steps necessary to do that:
 
 3. Next step is to press `Refresh Token` <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[13]</a> button.
 
- This will initiate the request to PA API and try to retrieve the token we specified. If everything is successful, the `APS Token` <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[12]</a> field will be filled with token:
+ This will initiate the request to OA API and try to retrieve the token we specified. If everything is successful, the `APS Token` <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[12]</a> field will be filled with token:
  
  [[img/ex1-token-panel.png]]
  
