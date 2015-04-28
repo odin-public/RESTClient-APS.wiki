@@ -38,7 +38,7 @@ If someone wants to make that happen, I will gladly provide any information that
 
 It only works fine because authentication is disabled for OA API (that is usually done on testing environments, unlike the picture below, host whitelist is also enabled when that is the case):
 
-[[img/pa-api-noauth.png]]
+[[img/oa-api-noauth.png]]
 
 _It is always better to have this feature and not need it than need it and not have it_.
 

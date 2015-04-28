@@ -59,7 +59,7 @@ In that case, the request to OA API will contain `1000001` as `account_id` and `
 
 Basically, when you've selected token type and entered the parameters, you need to choose where to send the token fetching request (OA API URL) and specify HTTP authentication credentials in fields <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[8]</a> and <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[9]</a> [[if they are necessary|Frequently-Asked-Questions#why-do-you-have-username-and-password-fields-9-on-aps-panel-it-seems-to-work-fine-without-them]] (they are the **same crdentials you use on OA login screen in the browser**, most of the time, `admin` user's credentials are used):
 
-[[img/pa-api-parameters-example.png]]
+[[img/oa-api-parameters-example.png]]
 
 * **Note:** Field <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[8]</a> will be auto-filled to default value each time hostname in field <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[4]</a> is updated. On the picture above, the value was auto-filled from `http://mn:8080/aps/2/resources/` in field <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[4]</a>.
 

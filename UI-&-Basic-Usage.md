@@ -58,7 +58,7 @@ Here are the steps necessary to do that:
 
  Operation we are trying to perform is done via `GET` verb so no need to adjust anything in the field on the left. As soon as we enter the request URL <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[4]</a>, OA API URL <a href="UI-&-Basic-Usage#aps-panel" target="restclientApsUI">[8]</a> will be derived from it automatically:
 
- ![[img/ex1-pa-api-url.png]]
+ [[img/ex1-oa-api-url.png]]
 
  You can adjust it manually, but **it will be reset every time a host part of main URL <a href="UI-&-Basic-Usage#request-panel" target="restclientApsUI">[4]</a> is changed**.
 
