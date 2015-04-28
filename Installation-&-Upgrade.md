@@ -34,6 +34,6 @@ Even though the upgrade is supported, it is always better to perform a clean ins
 
 Upgrade procedure is simple: you need to use a link (or a downloaded file) to the new version (from the official repository) and initiate the installation.
 
-* **Note:** It is recommended to open [Browser Toolbox](https://developer.mozilla.org/en-US/docs/Tools/Browser_Toolbox) on `Console` tab right after restarting Firefox during upgrade. That way, if an issue occurs you will be able to submit screenshot of that log in a support request in the [issues](../issues) section. Here is the example log for **successful clean installation**:
+* **Note:** From (target) **version 1.3** and up , it is recommended to open [Browser Toolbox](https://developer.mozilla.org/en-US/docs/Tools/Browser_Toolbox) on `Console` tab right after restarting Firefox during upgrade. That way, if an issue occurs you will be able to submit screenshot of that log in a support request in the [issues](../issues) section. Here is the example log for **successful clean installation**:
 
 [[img/log-clean-install.png]]
