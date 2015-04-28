@@ -37,3 +37,9 @@ Upgrade procedure is simple: you need to use a link (or a downloaded file) to th
 * **Note:** From (target) **version 1.3** and up , it is recommended to open [Browser Toolbox](https://developer.mozilla.org/en-US/docs/Tools/Browser_Toolbox) on `Console` tab right after restarting Firefox during upgrade. That way, if an issue occurs you will be able to submit screenshot of that log in a support request in the [issues](../issues) section. Here is the example log for **successful clean installation**:
 
 [[img/log-clean-install.png]]
+
+And here is a failed upgrade:
+
+[[img/log-upgrade-fail.png]]
+
+* **Note:** The only way to know if the upgrade has failed except log (which was not introduced before v1.3) is to go into `about:config` in Firefox and check that the value of option `extension.restclient.version` is the same as the version you see next to RESTClient APS logo in the top right corner of a main extension window.
