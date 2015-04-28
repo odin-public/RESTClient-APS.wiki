@@ -2,7 +2,7 @@
 
 **Getting Started**
 * [[Requirements]]
-* [[Installation]]
+* [[Installation/Upgrade|Installation-Upgrade]]
 * [[UI & Basic Usage|UI-&-Basic-Usage]]
 * [[FAQ|Frequently-Asked-Questions]]
 
