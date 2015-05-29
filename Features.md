@@ -179,4 +179,4 @@ The fastest way to **download new update** is to click `Download: restclient-aps
 
  [[img/ta-autoresize.png]]
 
-* **APS Parameters Autofill**. If RESTClient APS button is used when the active browser tab contains an OA screen, the newly open RESTClient APS screen will have its controller, OA API URL and sometimes account ID and subscription ID fields pre-filled with values from that tab. This feature was **introduced in version 1.3**.
+* **APS Parameters Autofill**. If RESTClient APS button is used when the active browser tab contains an OA screen, the newly open RESTClient APS screen will have its controller, OA API URL and sometimes account ID and subscription ID fields pre-filled with values from that tab. This feature was **introduced in version 1.3**. In **version 1.4** and up, this feature will also fetch the APS token from active OA tab directly (this will work in CCP and in some other places, like OACI APS screens).
